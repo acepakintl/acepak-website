@@ -69,13 +69,6 @@ button{font:inherit}
 .btn-sm{padding:10px 16px;font-size:.72rem}
 
 /* Top bar */
-.topbar{background:var(--color-topband);color:var(--color-topband-text);font-family:var(--font-ui);font-size:.74rem}
-.topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:10px 20px;min-height:46px;flex-wrap:wrap;padding-block:6px}
-.offices{letter-spacing:.08em;text-transform:uppercase}
-.offices b{color:var(--color-topband-text);font-weight:600}
-.topbar-right{display:flex;align-items:center;gap:16px}
-.tb-phone{display:inline-flex;align-items:center;gap:8px;color:var(--color-topband-text);font-weight:600;font-size:.82rem;text-decoration:none;letter-spacing:.02em}
-.tb-phone .ic{width:16px;height:16px;color:var(--color-brand-green)}
 
 /* Header */
 .site-head{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 8px 24px -20px rgba(54,57,62,.5)}
@@ -380,8 +373,6 @@ details.codes[open] summary::after{content:"\2212"}
   .c-list{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:720px){
-  .offices{display:none}
-  .topbar-inner{justify-content:space-between}
   .sl-arrow{display:none}
   .slide-inner{padding-block:56px 132px}
   .slide-mark{width:70%;right:-12%;top:62%}
@@ -407,7 +398,6 @@ details.codes[open] summary::after{content:"\2212"}
   .brand-sub{font-size:.54rem}
   .head-inner{min-height:72px}
   .person{grid-template-columns:104px minmax(0,1fr)}
-  .tb-phone{font-size:.78rem}
 }
 
 /* Motion: scroll reveals, slide text entrance, slider timer, gallery carousel controls, header shadow.
